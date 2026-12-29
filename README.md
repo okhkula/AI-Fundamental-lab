@@ -27,7 +27,7 @@ Click a topic to open it in the browser. Labs 1–10 are PDFs (editable Word cop
 
 ## 🔗 Related projects
 
-- [Traveling Salesman Problem using Hill Climbing](https://github.com/okhkula/Traveling-Salesman-Problem-using-Hill-Climbing-Algorithm)
+- [Traveling Salesman Problem using Hill Climbing](https://github.com/okhkula/tsp-hill-climbing)
 - [Loan Default Prediction](https://github.com/okhkula/Loan-Default-Prediction-)
 
 ## 📄 License
